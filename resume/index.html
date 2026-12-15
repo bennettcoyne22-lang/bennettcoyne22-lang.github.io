@@ -62,7 +62,9 @@ header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align
 .pf p{color:var(--mut);font-size:15px;max-width:52ch}
 .btn{display:inline-block;font:600 15px "Inter Tight",sans-serif;padding:10px 16px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;white-space:nowrap}
 .btn:hover{background:var(--acc)}
-.hl{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:2px solid var(--ink)}
+.hlg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px;margin-top:14px}
+.hlg h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin-bottom:8px}
+.hl{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .hl li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
 .hl li b{font:700 19px "Inter Tight",sans-serif;display:block;margin-bottom:2px}
 .cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:14px}
@@ -83,7 +85,7 @@ footer{margin-top:clamp(28px,4vw,44px);padding-top:16px;border-top:1px solid var
  .kpi,.kpi:nth-child(3n+2),.kpi:nth-child(3n){padding:16px 12px 16px 0;border-left:0}
  .kpi:nth-child(2n){padding-left:14px;border-left:1px solid var(--line)}
  .job{grid-template-columns:minmax(0,1fr)}
- .pf{grid-template-columns:minmax(0,1fr)}.hl{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .pf{grid-template-columns:minmax(0,1fr)}.hlg{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
  .chart{height:200px}.col:not(.hi):not(.lab) .val{visibility:hidden}.mo{font-size:11px}.val{font-size:11.5px}
 }
 @media(max-width:460px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -114,6 +116,12 @@ footer{margin-top:clamp(28px,4vw,44px);padding-top:16px;border-top:1px solid var
  <p class="note">Weeks start on the date shown. December 15 is left out as a partial week.</p>
 </section>
 
+<section aria-labelledby="h-top">
+ <h2 id="h-top">Top Amboras videos since I started as campaign manager</h2>
+ <p class="sub">The highest-viewed creator videos in the program from September 1 to December 15. Each card opens the video.</p>
+ <div class="cards" id="cards"></div>
+</section>
+
 <section aria-labelledby="h-exp">
  <h2 id="h-exp">Experience</h2>
  <div id="jobs"></div>
@@ -128,20 +136,25 @@ footer{margin-top:clamp(28px,4vw,44px);padding-top:16px;border-top:1px solid var
  </div>
 </section>
 
+
 <section aria-labelledby="h-hl">
  <h2 id="h-hl">Highlights</h2>
- <ul class="hl">
-  <li><b>5.4M views, 10% engagement</b>One video for No Unity in June 2026, my first month posting UGC.</li>
-  <li><b>#2 creator company-wide</b>On the Amboras roster in August, before they brought me on as a campaign manager.</li>
-  <li><b>1.67M views in one day</b>Across the Amboras roster on November 3, one of 7 days over 1M.</li>
-  <li><b>17 creators in 4 days</b>Recruited to launch Pazi's in-house program, past the 15-creator target.</li>
- </ul>
-</section>
-
-<section aria-labelledby="h-top">
- <h2 id="h-top">Top Amboras videos since I started as campaign manager</h2>
- <p class="sub">The highest-viewed creator videos in the program from September 1 to December 15. Each card opens the video.</p>
- <div class="cards" id="cards"></div>
+ <div class="hlg">
+  <div>
+   <h3>Creator highlights</h3>
+   <ul class="hl">
+    <li><b>5.4M views, 10% engagement</b>One video for Knowunity in June 2026, my first month posting UGC.</li>
+    <li><b>#2 creator company-wide</b>On the Amboras roster in August, before they brought me on as a campaign manager.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Campaign highlights</h3>
+   <ul class="hl">
+    <li><b>1.67M views in one day</b>Across the Amboras roster on November 3, one of 7 days over 1M.</li>
+    <li><b>6× weekly posts</b>Amboras went from 772 to 4,809 posts a week as I scaled onboarding and the trial-to-unlock system.</li>
+   </ul>
+  </div>
+ </div>
 </section>
 
 <footer>Amboras figures come from the program's analytics dashboard (SideShift tracking), September 1 to December 15, 2026. Roster counts are dashboard snapshots from November 28 and December 14, 2026. Video views as of December 15, 2026. Personal creator figures come from my SideShift creator profile.</footer>
