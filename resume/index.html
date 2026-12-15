@@ -184,7 +184,7 @@ const jobs=[
  ['FreeCode','Creator manager','December 2026 to present',[
   'Running FreeCode\'s creator program and scripts on short-form video formats already proven in my other programs.',
   'Passed the FreeCode creator trial myself in <b>9 posts</b> before recruiting creators to it.',
-  'My FreeCode account is <a href="https://www.instagram.com/bennett.buildss/" target="_blank" rel="noopener">@bennett.buildss</a>. You can check it out <a href="https://www.instagram.com/bennett.buildss/" target="_blank" rel="noopener">here</a>.'
+  'My FreeCode account is <a href="https://www.instagram.com/bennett.buildss/" target="_blank" rel="noopener">@bennett.buildss</a>.'
  ],['Program setup','Scripts','Trial design']]
 ];
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="meta"><b>${j[0]}</b><span>${j[1]}</span><span>${j[2]}</span></div><div><ul>${j[3].map(l=>`<li>${l}</li>`).join('')}</ul><div class="chips">${j[4].map(c=>`<span>${c}</span>`).join('')}</div></div></div>`).join('');
