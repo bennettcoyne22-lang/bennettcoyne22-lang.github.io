@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bennett Coyne | Creator program manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111318,#eef0f4);--mut:light-dark(#5b6170,#9aa1b0);
+ --line:light-dark(#e4e6eb,#262a33);--soft:light-dark(#f5f6f8,#171a21);--acc:light-dark(#2448d8,#7b98ff);--acc2:light-dark(#c9d3fb,#2b3766)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1,h2,h3,.num{font-family:"Inter Tight",Inter,system-ui,sans-serif}
+h1{font-weight:700;font-size:clamp(36px,5vw,52px);line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-weight:700;font-size:22px;line-height:1.2;margin:0 0 4px}
+h3{font-weight:600;font-size:18px;line-height:1.25;margin:0}
+p{margin:0}
+a{color:var(--acc)}
+section{padding-top:clamp(28px,4vw,44px);margin-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
+.sub{color:var(--mut);font-size:15px;margin-bottom:18px}
+
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end}
+.role{font:500 20px/1.3 "Inter Tight",sans-serif;color:var(--mut);margin-top:10px}
+.lede{max-width:64ch;margin-top:18px;font-size:17px}
+.contact{display:grid;gap:4px;font-size:15px;text-align:right}
+.contact span{color:var(--mut)}
+
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(28px,4vw,40px);border-top:2px solid var(--ink)}
+.kpi{padding:18px 18px 18px 0;border-bottom:1px solid var(--line)}
+.kpi:nth-child(3n+2),.kpi:nth-child(3n){padding-left:18px;border-left:1px solid var(--line)}
+.num{font-weight:700;font-size:clamp(32px,4.4vw,46px);line-height:1}
+.kpi .num.a{color:var(--acc)}
+.kpi p{font-size:14.5px;color:var(--mut);margin-top:8px}
+
+.chart{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:clamp(6px,1.4vw,14px);align-items:end;height:240px;margin-top:8px;padding-top:24px}
+.col{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.bar{background:var(--acc2);border-radius:4px 4px 0 0;position:relative}
+.col.hi .bar{background:var(--acc)}
+.col.pt .bar{background:repeating-linear-gradient(135deg,var(--acc2) 0 6px,transparent 6px 10px);border:1px solid var(--acc2);border-bottom:0}
+.val{font:600 13.5px "Inter Tight",sans-serif;margin-bottom:6px;white-space:nowrap}
+.mo{font-size:13px;color:var(--mut);padding-top:8px;border-top:1px solid var(--ink)}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.meta b{display:block;font:600 18px "Inter Tight",sans-serif}
+.meta span{display:block;font-size:14px;color:var(--mut)}
+.job ul{margin:0;padding-left:18px}
+.job li{margin:0 0 6px}
+.job li b{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips span{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--soft);color:var(--ink)}
+
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:14px}
+.two .kpi{border-bottom:0}
+.pf{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 28px;align-items:center;border-top:2px solid var(--ink);padding-top:18px;margin-top:14px}
+.pf p{color:var(--mut);font-size:15px;max-width:52ch}
+.btn{display:inline-block;font:600 15px "Inter Tight",sans-serif;padding:10px 16px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--acc)}
+.hl{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:2px solid var(--ink)}
+.hl li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hl li b{font:700 19px "Inter Tight",sans-serif;display:block;margin-bottom:2px}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:14px}
+.card{text-decoration:none;color:var(--ink);display:grid;gap:8px}
+.th{position:relative;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:var(--soft)}
+.th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.card:hover img{transform:scale(1.03)}
+.th .v{position:absolute;left:8px;bottom:8px;background:rgba(10,12,16,.78);color:#fff;font:600 13px "Inter Tight",sans-serif;padding:4px 8px;border-radius:5px}
+.card .c{font-size:13px;color:var(--mut);line-height:1.35}
+.card .c b{display:block;color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
+
+footer{margin-top:clamp(28px,4vw,44px);padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+
+@media(max-width:760px){
+ header{grid-template-columns:minmax(0,1fr)}.contact{text-align:left}
+ .kpis,.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .kpi,.kpi:nth-child(3n+2),.kpi:nth-child(3n){padding:16px 12px 16px 0;border-left:0}
+ .kpi:nth-child(2n){padding-left:14px;border-left:1px solid var(--line)}
+ .job{grid-template-columns:minmax(0,1fr)}
+ .pf{grid-template-columns:minmax(0,1fr)}.hl{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .chart{height:200px}.col:not(.hi):not(.lab) .val{visibility:hidden}.mo{font-size:11px}.val{font-size:11.5px}
+}
+@media(max-width:460px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{@page{size:letter;margin:.4in}:root{color-scheme:light}.wrap{padding:0}body{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+ <div>
+  <h1>Bennett Coyne</h1>
+  <div class="role">UGC creator program manager and creator</div>
+  <p class="lede">I run short-form creator programs for consumer apps and AI tools, from recruiting and onboarding to daily video review, tiering and performance tracking. Since I took over the Amboras creator program in September, it has generated 70 million views.</p>
+ </div>
+ <div class="contact">
+  <a href="https://thehiveugc.com">thehiveugc.com</a>
+  <span>Remote, US</span>
+ </div>
+</header>
+
+<div class="kpis" id="kpis"></div>
+
+<section aria-labelledby="h-chart">
+ <h2 id="h-chart">Amboras weekly views more than doubled after I took over</h2>
+ <p class="sub">Views per week across the creator program since September 1. Weekly posts grew from 772 to a peak of 4,809 over the same period.</p>
+ <div class="chart" id="chart" role="img" aria-label="Weekly views from the week of September 1 (3.3M) to a peak of 7.2M in the week of November 3, and 4.7M in the week of December 8."></div>
+ <p class="note">Weeks start on the date shown. December 15 is left out as a partial week.</p>
+</section>
+
+<section aria-labelledby="h-exp">
+ <h2 id="h-exp">Experience</h2>
+ <div id="jobs"></div>
+</section>
+
+<section aria-labelledby="h-cr">
+ <h2 id="h-cr">As a creator</h2>
+ <div class="pf">
+  <div class="num a">10M+</div>
+  <p>views combined across all my accounts. I still post my own UGC, so the briefs and feedback I give creators come from what is working on my own videos.</p>
+  <a class="btn" href="../">View my creator portfolio</a>
+ </div>
+</section>
+
+<section aria-labelledby="h-hl">
+ <h2 id="h-hl">Highlights</h2>
+ <ul class="hl">
+  <li><b>5.4M views, 10% engagement</b>One video for No Unity in June 2026, my first month posting UGC.</li>
+  <li><b>#2 creator company-wide</b>On the Amboras roster in August, before I moved into running the program.</li>
+  <li><b>1.67M views in one day</b>Across the Amboras roster on November 3, one of 7 days over 1M.</li>
+  <li><b>17 creators in 4 days</b>Recruited to launch Pazi's in-house program, past the 15-creator target.</li>
+ </ul>
+</section>
+
+<section aria-labelledby="h-top">
+ <h2 id="h-top">Top Amboras videos since I took over</h2>
+ <p class="sub">The highest-viewed creator videos in the program from September 1 to December 15. Each card opens the video.</p>
+ <div class="cards" id="cards"></div>
+</section>
+
+<footer>Amboras figures come from the program's analytics dashboard (SideShift tracking), September 1 to December 15, 2026. Roster counts are dashboard snapshots from November 28 and December 14, 2026. Video views as of December 15, 2026. Personal creator figures come from my SideShift creator profile.</footer>
+
+</div>
+<script>
+{
+const kpis=[
+ ['70.0M','views across the Amboras program since I took over in September',1],
+ ['42,500+','posts published by the creators I manage'],
+ ['5.3M','likes, comments, shares and saves on those posts'],
+ ['867K','average views a day in November, up from 498K in September'],
+ ['1.67M','views in a single day (November 3), one of 7 days over 1M'],
+ ['234','creators managed at once: 40 unlocked and 194 on trial']
+];
+document.getElementById('kpis').innerHTML=kpis.map(k=>`<div class="kpi"><div class="num${k[2]?' a':''}">${k[0]}</div><p>${k[1]}</p></div>`).join('');
+
+const months=[['Sep 1',3.28,'lab'],['Sep 8',4.03],['Sep 15',3.67],['Sep 22',3.16],['Sep 29',2.91],['Oct 6',3.45],['Oct 13',3.20],['Oct 20',4.57],['Oct 27',6.72],['Nov 3',7.16,'hi'],['Nov 10',5.87],['Nov 17',4.82],['Nov 24',5.84],['Dec 1',6.02],['Dec 8',4.67,'lab']];
+const max=7.16;
+document.getElementById('chart').innerHTML=months.map(m=>`<div class="col ${m[2]||''}"><div class="val">${m[1].toFixed(1)}M</div><div class="bar" style="height:${(m[1]/max*82).toFixed(1)}%"></div><div class="mo">${m[0]}</div></div>`).join('');
+
+const jobs=[
+ ['Amboras','Creator program manager','September 2026 to present',[
+  '<b>70.0M views, 42,500+ posts and 5.3M engagements</b> since September 1, including <b>22.8M views in the last 30 days</b>.',
+  'Grew weekly posts <b>6×, from 772 to 4,809</b>, and lifted average daily views from 498K in September to <b>867K in November</b>.',
+  'Manage <b>234 creators at once</b> (40 unlocked, 194 on trial), with <b>331 more</b> moving through a staged onboarding pipeline.',
+  'Run a view-based trial: creators unlock at 25K views on one video. Unlocked creators average <b>4.2K views per video, 3.8× the trial average</b>.',
+  'Review every creator video before it posts, tier creators by views per video, and run weekly creator calls and daily office hours.'
+ ],['Video review','Tiering','Onboarding','Analytics dashboard','Discord creator rooms']],
+ ['The Hive','Founder','2026 to present',[
+  'Built a UGC creator community of <b>around 350 creators</b>, with a web platform where creators connect their portfolios and apply to paid brand campaigns.',
+  'Creators are filtered by country and verified for Tier 1 audiences (US, CA, UK, AU). <b>8 brand campaigns</b> have run through it.'
+ ],['Community','Creator sourcing','Campaign listings']],
+ ['Pazi AI','Creator manager','December 2026 to present',[
+  'Hired to build Pazi\'s in-house creator program from scratch.',
+  'Recruited <b>17 creators in 4 days</b>, beating the 15-creator launch target.',
+  'Built the program\'s Discord with a custom bot that gives each creator a private room and moves them from onboarding to active.',
+  'Wrote the 3-day account warm-up guide, and review and approve every video before it posts.'
+ ],['Recruiting','Discord bot','Warm-up guide','Video approval']],
+ ['FreeCode','Creator manager','December 2026 to present',[
+  'Running FreeCode\'s creator program and scripts on short-form video formats already proven in my other programs.',
+  'Passed the FreeCode creator trial myself in <b>9 posts</b> before recruiting creators to it.',
+  'My FreeCode account is <a href="https://www.instagram.com/bennett.buildss/" target="_blank" rel="noopener">@bennett.buildss</a>. You can check it out <a href="https://www.instagram.com/bennett.buildss/" target="_blank" rel="noopener">here</a>.'
+ ],['Program setup','Scripts','Trial design']]
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="meta"><b>${j[0]}</b><span>${j[1]}</span><span>${j[2]}</span></div><div><ul>${j[3].map(l=>`<li>${l}</li>`).join('')}</ul><div class="chips">${j[4].map(c=>`<span>${c}</span>`).join('')}</div></div></div>`).join('');
+
+const cards=[
+ ['ig_DdCieNkttDN.jpg',463742,'@erenlovesecom','Instagram','Sep 8','https://www.instagram.com/reel/DdCieNkttDN/'],
+ ['ig_DgV6hxzthBd.jpg',229177,'@gmaxecom','Instagram','Nov 29','https://www.instagram.com/reel/DgV6hxzthBd/'],
+ ['fb_1666789744908565.jpg',170284,'@lenalovesecom','Facebook','Nov 30','https://www.facebook.com/reel/1666789744908565'],
+ ['ig_DgbUz1ANwq4.jpg',158706,'@ecom.withhafsa','Instagram','Dec 1','https://www.instagram.com/reel/DgbUz1ANwq4/'],
+ ['ig_DgYoIMjKZbx.jpg',135549,'@itsreallyroseeee','Instagram','Nov 30','https://www.instagram.com/reel/DgYoIMjKZbx/'],
+ ['ig_DglJlRGPP23.jpg',129520,'@teenabuildssites','Instagram','Dec 5','https://www.instagram.com/reel/DglJlRGPP23/']
+];
+const fmt=n=>n>=1e6?(n/1e6).toFixed(1)+'M':Math.round(n/1e3)+'K';
+document.getElementById('cards').innerHTML=cards.map(c=>`<a class="card" href="${c[5]}" target="_blank" rel="noopener" aria-label="${c[2]} on ${c[3]}, ${c[1].toLocaleString('en-US')} views"><div class="th"><img src="thumbs/${c[0]}" alt="" loading="lazy"><span class="v">${fmt(c[1])} views</span></div><div class="c"><b>${c[2]}</b>${c[3]} · ${c[4]}</div></a>`).join('');
+}
+</script>
+</body>
+</html>
