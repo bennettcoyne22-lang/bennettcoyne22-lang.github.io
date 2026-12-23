@@ -46,8 +46,8 @@ b.n{display:block;line-height:.95;font-variant-numeric:tabular-nums}
 .sign b{font-size:clamp(88px,12.4vw,176px);letter-spacing:-.06em;margin-left:-.04em}
 .sign h2{margin-top:20px;max-width:17ch}
 .sign p{font-weight:500;max-width:32ch}
-.sign .s2{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
-.sign .s2 b{font-size:clamp(46px,5.4vw,76px);letter-spacing:-.04em;margin:0 0 10px}
+.sign .s2{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px}
+.sign .s2 b{font-size:clamp(46px,5vw,68px);letter-spacing:-.04em;margin:0 0 10px}
 .mo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);height:340px}
 .mo div{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:15px;font-weight:500}
 .mo em{font:500 clamp(18px,2vw,26px) "Space Grotesk",sans-serif;letter-spacing:-.02em}
@@ -93,7 +93,7 @@ footer p{max-width:96ch}
 @media(max-width:900px){
  .hero{min-height:0;padding-bottom:0}
  #curve{position:relative;inset:auto;height:360px;margin:12px calc(-1*max(5vw,20px)) 0}
- .nums,.sign .in{grid-template-columns:minmax(0,1fr)}.mo{height:280px}
+ .nums,.sign .in{grid-template-columns:minmax(0,1fr)}.mo{height:280px}.sign .s2{grid-template-columns:repeat(2,minmax(0,1fr))}
  ol{grid-template-columns:repeat(2,minmax(0,1fr))}
  .prog>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.prog p{grid-column:1/-1}
  .wk div:not(.hi):not(.e) em{visibility:hidden}.wk div:not(.s) span{visibility:hidden}.wk{height:280px}
@@ -145,6 +145,7 @@ em{font-style:normal}
    <div><b class="n">2×</b><p>October's signups, reached in December with 10 days left in the month</p></div>
    <div><b class="n">10,718</b><p>signups in the best week, with a best day of 2,240</p></div>
    <div><b class="n">4×</b><p>more signups per view: 1.78 per 1,000 in mid-December, up from 0.44 in late November</p></div>
+   <div><b class="n">$3.48</b><p>overall CPM, from August 31 to December 6</p></div>
   </div>
  </div>
 </section>
@@ -209,7 +210,7 @@ em{font-style:normal}
 </section>
 </main>
 
-<footer><p class="in">Views, posts and engagement are program totals from the Amboras analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. Signups count every new Amboras account from September 23 to December 21, 2026, the dashboard's 90-day view, so the first three weeks of September aren't included. Unlock and review figures run through December 21. The 35 creators are those whose first Amboras video over 100K views was posted between September 1 and December 23. The roster (40 unlocked, 194 on trial) and views-per-video figures are from November 28. Video views are as of December 15 (the top video, November 28), and the last 30 days are November 23 to December 22.</p></footer>
+<footer><p class="in">Views, posts and engagement are program totals from the Amboras analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. Signups count every new Amboras account from September 23 to December 21, 2026, the dashboard's 90-day view, so the first three weeks of September aren't included. CPM is creator pay divided by program views from August 31 to December 6, the last pay period that is fully paid out. Unlock and review figures run through December 21. The 35 creators are those whose first Amboras video over 100K views was posted between September 1 and December 23. The roster (40 unlocked, 194 on trial) and views-per-video figures are from November 28. Video views are as of December 15 (the top video, November 28), and the last 30 days are November 23 to December 22.</p></footer>
 
 <script>
 {
