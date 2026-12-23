@@ -13,7 +13,7 @@
 html,body{margin:0}
 body{background:#fff;color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,b.n{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:500;letter-spacing:-.025em;margin:0}
-h1{font-size:clamp(40px,5.4vw,72px);line-height:1;text-wrap:balance}
+h1{font-size:min(7.4vw,84px);line-height:1.02;white-space:nowrap}
 h2{font-size:clamp(30px,3.6vw,46px);line-height:1.06;text-wrap:balance}
 h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
 p{margin:0}a{color:inherit}
@@ -25,9 +25,8 @@ b.n{display:block;line-height:.95;font-variant-numeric:tabular-nums}
 
 .hero{background:var(--ice);position:relative;min-height:min(860px,max(660px,58vw));padding:28px max(5vw,20px) 0;overflow:hidden}
 .hero .in{position:relative;z-index:1;pointer-events:none}.hero a{pointer-events:auto}
-.top{display:flex;justify-content:space-between;gap:16px;font-weight:600}
-.hero h1{max-width:10.5ch;margin-top:clamp(40px,5vw,72px)}
-.hero p{max-width:40ch;margin-top:22px;font-size:18px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;font-weight:600}.top small{display:block;font-size:15px;font-weight:400}.top *{white-space:nowrap;flex:none}
+.hero h1{margin-top:clamp(40px,5vw,72px)}
 #curve{position:absolute;inset:0}
 #curve svg{display:block;width:100%;height:100%}
 #curve text{font:500 15px Inter,sans-serif;fill:var(--ink)}
@@ -91,7 +90,7 @@ footer{background:var(--ink);color:#c3dbe4;font-size:14px;padding:32px max(5vw,2
 footer p{max-width:96ch}
 
 @media(max-width:900px){
- .hero{min-height:0;padding-bottom:0}.hero h1{max-width:12ch}
+ .hero{min-height:0;padding-bottom:0}
  #curve{position:relative;inset:auto;height:360px;margin:12px calc(-1*max(5vw,20px)) 0}
  .nums,.sign .in{grid-template-columns:minmax(0,1fr)}.mo{height:280px}
  ol{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -111,9 +110,8 @@ em{font-style:normal}
 
 <header class="hero">
  <div class="in">
-  <div class="top"><span>Bennett Coyne</span><a href="../">Watch my videos</a></div>
-  <h1>I helped take Amboras past 100 million views</h1>
-  <p>I'm a UGC campaign manager. Amboras, an AI ecommerce platform, brought me on in September to manage its creators. Since then the program has added 76 million views and more than 51,000 signups.</p>
+  <div class="top"><span>Bennett Coyne<small>UGC campaign manager</small></span><a href="../">Watch my videos</a></div>
+  <h1>I helped take Amboras<br>past 100 million views</h1>
  </div>
  <div id="curve" role="img" aria-label="Total views on the Amboras creator program from May to December 2026: 28 million when I was brought on in September, 100 million on December 17 and 104 million by December 22."></div>
 </header>
@@ -162,9 +160,9 @@ em{font-style:normal}
   <p class="lead">Good feedback, fast, every day. In November I had 234 creators on the roster at once, and this is the system that kept them moving.</p>
   <div class="day">
    <div><b class="n">~100</b><p>videos I review a day</p></div>
-   <div><b class="n">50+</b><p>creators I talk to consistently</p></div>
-   <div><b class="n">2 hrs</b><p>typical wait for my review, and 99.5% are back within a day</p></div>
-   <div><b class="n">697</b><p>creators finished onboarding, out of 1,213 who started</p></div>
+   <div><b class="n">99.5%</b><p>of reviews back within 24 hours</p></div>
+   <div><b class="n">2 hrs</b><p>typical wait for my review</p></div>
+   <div><b class="n">35</b><p>creators I coached to their first Amboras video past 100K views</p></div>
   </div>
   <ol>
    <li><h3>Onboard</h3><p>Creators go through a step-by-step portal and a daily call, so they start with the brief, contract and accounts done.</p></li>
@@ -180,7 +178,7 @@ em{font-style:normal}
 <section class="band" aria-labelledby="s4">
  <div class="in">
   <h2 id="s4">Top videos from creators I manage</h2>
-  <p class="lead">The biggest post since September reached 2.87 million views. Here are eight more that took off.</p>
+  <p class="lead">All posted since September. The biggest one reached 2.87 million views.</p>
   <div class="vids" id="vids"></div>
  </div>
 </section>
@@ -193,7 +191,6 @@ em{font-style:normal}
    <div><h3>Pazi AI<small>Creator manager, December 2026 to present</small></h3><b class="n">17 creators in 4 days</b><p>I beat the target of 15, set up the Discord and its bot, wrote the warm-up guide and approve videos before they post.</p></div>
    <div><h3>FreeCode<small>Creator manager, December 2026 to present</small></h3><b class="n">Program and scripts</b><p>I manage creators and scripts. I passed the creator trial myself in 9 posts before recruiting anyone to it.</p></div>
    <div><h3>Little Bird<small>With a partner, 2026</small></h3><b class="n">9 creators signed</b><p>Recruiting, contracts, new scripts every week and regular client meetings.</p></div>
-   <div><h3>Dreamina by CapCut<small>Creator sourcing, summer 2026</small></h3><b class="n">About 130 applications</b><p>I built the application form, reached out to creators and put together the UGC strategy.</p></div>
   </div>
  </div>
 </section>
@@ -209,7 +206,7 @@ em{font-style:normal}
 </section>
 </main>
 
-<footer><p class="in">Views, posts and engagement are program totals from the Amboras analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. Signups count every new Amboras account from September 23 to December 21, 2026, the dashboard's 90-day view, so the first three weeks of September aren't included. Onboarding, unlock and review figures run through December 21. The roster (40 unlocked, 194 on trial) and views-per-video figures are from November 28. Video views are as of December 15, and the last 30 days are November 23 to December 22.</p></footer>
+<footer><p class="in">Views, posts and engagement are program totals from the Amboras analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. Signups count every new Amboras account from September 23 to December 21, 2026, the dashboard's 90-day view, so the first three weeks of September aren't included. Unlock and review figures run through December 21. The 35 creators are those whose first Amboras video over 100K views was posted between September 1 and December 23. The roster (40 unlocked, 194 on trial) and views-per-video figures are from November 28. Video views are as of December 15 (the top video, November 28), and the last 30 days are November 23 to December 22.</p></footer>
 
 <script>
 {
@@ -233,8 +230,8 @@ const w=[['Sep 1',3.28],['',4.03],['',3.67],['',3.16],['Sep 29',2.91],['',3.45],
 document.getElementById('wk').innerHTML=w.map(([d,v],i)=>`<div class="${v==7.16?'hi ':''}${i%15?'':'e '}${d?'s':''}"><em>${v.toFixed(1)}</em><i style="height:${v/7.16*82}%"></i><span>${d}</span></div>`).join('');
 
 const T='https://www.tiktok.com/',G='https://www.instagram.com/reel/';
-const v=[['tt_7703423148200414494','579K','@aiwithtroy',T+'@aiwithtroy/video/7703423148200414494'],['ig_DdCieNkttDN','464K','@erenlovesecom',G+'DdCieNkttDN/'],['ig_DgBgZ5TMNNe','454K','@siteswithty',G+'DgBgZ5TMNNe/'],['ig_Df5iOfDqZAa','431K','@itsreallyroseeee',G+'Df5iOfDqZAa/'],['ig_DgLoSmxKNT7','404K','@itsreallyroseeee',G+'DgLoSmxKNT7/'],['tt_7702934827972037908','371K','@robbedoesecom',T+'@robbedoesecom/video/7702934827972037908'],['tt_7705671569900702990','359K','@zar.ecomz',T+'@zar.ecomz/video/7705671569900702990'],['tt_7683750931883625758','330K','@aiwithtroy',T+'@aiwithtroy/video/7683750931883625758']];
-document.getElementById('vids').innerHTML=v.map(([f,n,h,u])=>`<a href="${u}" target="_blank" rel="noopener"><img src="../resume/thumbs/${f}.jpg" alt="" loading="lazy"><b>${n} views</b>${h}</a>`).join('');
+const v=[['thumbs/ig_DfF_bmhxzwj','2.87M','@zays_ecom',G+'DfF_bmhxzwj/'],['tt_7703423148200414494','579K','@aiwithtroy',T+'@aiwithtroy/video/7703423148200414494'],['ig_DdCieNkttDN','464K','@erenlovesecom',G+'DdCieNkttDN/'],['ig_DgBgZ5TMNNe','454K','@siteswithty',G+'DgBgZ5TMNNe/'],['ig_Df5iOfDqZAa','431K','@itsreallyroseeee',G+'Df5iOfDqZAa/'],['ig_DgLoSmxKNT7','404K','@itsreallyroseeee',G+'DgLoSmxKNT7/'],['tt_7702934827972037908','371K','@robbedoesecom',T+'@robbedoesecom/video/7702934827972037908'],['tt_7705671569900702990','359K','@zar.ecomz',T+'@zar.ecomz/video/7705671569900702990']];
+document.getElementById('vids').innerHTML=v.map(([f,n,h,u])=>`<a href="${u}" target="_blank" rel="noopener"><img src="${f.includes('/')?'':'../resume/thumbs/'}${f}.jpg" alt="" loading="lazy"><b>${n} views</b>${h}</a>`).join('');
 }
 </script>
 </body>
