@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bennett Coyne | Creator management portfolio</title>
+<meta name="description" content="Bennett Coyne, UGC campaign manager. One of two managers on the Amboras creator program, which has passed 100M views.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111318,#eef0f4);--mut:light-dark(#5b6170,#9aa1b0);
+ --line:light-dark(#e4e6eb,#262a33);--soft:light-dark(#f5f6f8,#171a21);--acc:light-dark(#2448d8,#7b98ff);--pre:light-dark(#8d94a5,#6d7587)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1,h2,h3,.num,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif}
+h2{font-weight:700;font-size:clamp(23px,2.6vw,28px);line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h3{font-weight:600;font-size:18px;line-height:1.3;margin:0 0 4px}
+p{margin:0}a{color:var(--acc)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+section{margin-top:clamp(48px,7vw,80px)}
+.sub{color:var(--mut);max-width:66ch;margin-bottom:22px}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:15px}
+.top b{font:700 18px "Inter Tight",sans-serif}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+h1{font-weight:700;font-size:clamp(38px,6.4vw,68px);line-height:1.02;letter-spacing:-.02em;margin:clamp(36px,6vw,64px) 0 0;max-width:17ch;text-wrap:balance}
+.lede{max-width:62ch;margin-top:20px;font-size:18px}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,44px);border-top:2px solid var(--ink)}
+.kpi{padding:18px 18px 0 0}.kpi+.kpi{padding-left:18px;border-left:1px solid var(--line)}
+.num{font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1}
+.kpi p{font-size:14.5px;color:var(--mut);margin-top:8px}
+
+.plot{position:relative;height:340px}
+.plot svg{display:block;width:100%;height:100%;overflow:visible}
+.plot text{font:500 13px Inter,sans-serif;fill:var(--mut)}
+.plot text.k{font:600 15px "Inter Tight",sans-serif;fill:var(--ink)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-100%);display:none}
+.tip b{display:block;font:600 15px "Inter Tight",sans-serif}
+details{margin-top:16px;font-size:14px}summary{cursor:pointer;color:var(--mut)}
+table{border-collapse:collapse;width:100%}
+details table{max-width:420px;margin-top:10px;font-variant-numeric:tabular-nums}
+details td,details th{text-align:right;padding:5px 0;border-bottom:1px solid var(--line);font-weight:400}
+details td:first-child,details th:first-child{text-align:left}
+
+.sys{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 32px;counter-reset:s}
+.sys li{counter-increment:s;border-top:2px solid var(--ink);padding-top:14px}
+.sys li::before{content:counter(s);font:700 15px "Inter Tight",sans-serif;color:var(--acc);display:block;margin-bottom:6px}
+.sys p{font-size:15.5px;color:var(--mut)}
+
+.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(32px,6vw,72px);align-items:start}
+.big{font-weight:700;font-size:clamp(52px,7vw,76px);line-height:.95;letter-spacing:-.02em;color:var(--acc)}
+.duo .st+.st{margin-top:26px}
+.duo .st p{margin-top:8px;max-width:32ch}
+.rows>div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:4px 20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rows>div:first-child{border-top:2px solid var(--ink)}
+.rows b{font-weight:600}.rows span{color:var(--mut)}
+
+.su td,.su th{text-align:left;padding:15px 20px 15px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.su thead th{font-size:14px;font-weight:500;color:var(--mut);padding:0 20px 8px 0;border-bottom:2px solid var(--ink)}
+.su tbody th{font:600 18px/1.35 "Inter Tight",sans-serif;width:22%}
+.su tbody th small{display:block;font:400 14px/1.4 Inter,sans-serif;color:var(--mut)}
+.su .n{font:700 20px/1.3 "Inter Tight",sans-serif;width:27%}
+.su td:last-child{color:var(--mut);padding-right:0}
+
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{text-decoration:none;color:var(--ink);display:grid;gap:8px}
+.th{position:relative;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--soft)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th span{position:absolute;left:8px;bottom:8px;background:rgba(10,12,16,.8);color:#fff;font:600 14px "Inter Tight",sans-serif;padding:4px 8px;border-radius:5px}
+.card div:last-child{font-size:13.5px;color:var(--mut)}.card b{display:block;color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis}
+
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{font:600 15px "Inter Tight",sans-serif;padding:11px 17px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+footer{margin-top:clamp(40px,6vw,64px);padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+
+@media(max-width:760px){
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.kpi:nth-child(3){padding-left:0;border-left:0}
+ .sys{grid-template-columns:minmax(0,1fr);gap:22px}.duo{grid-template-columns:minmax(0,1fr)}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.plot{height:280px}
+ .rows>div{grid-template-columns:minmax(0,1fr)}
+ .su thead{display:none}.su tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ .su tbody tr:first-child{border-top:2px solid var(--ink)}
+ .su tbody th,.su td,.su .n{display:block;width:auto;padding:0;border:0}.su .n{margin:4px 0;color:var(--acc)}
+}
+@media print{:root{color-scheme:light}.wrap{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+ <div class="top"><b>Bennett Coyne</b><nav aria-label="More work"><a href="../resume/">Resume</a><a href="../">My own videos</a><a href="https://thehiveugc.com">The Hive</a></nav></div>
+ <h1>Two managers. 100 million views.</h1>
+ <p class="lede">I'm a campaign manager at Amboras, an AI ecommerce platform. The creator campaign has just two managers, me and John McCarthy, and I lead the day-to-day work with creators. In December the program passed 100 million views, and 76 million of them came after I was brought on in September.</p>
+ <div class="kpis">
+  <div class="kpi"><div class="num">104M</div><p>total views on the Amboras program</p></div>
+  <div class="kpi"><div class="num">76M</div><p>of those since I was brought on in September</p></div>
+  <div class="kpi"><div class="num">45,000+</div><p>posts published since September</p></div>
+  <div class="kpi"><div class="num">234</div><p>creators on the roster at once in November</p></div>
+ </div>
+</header>
+
+<section aria-labelledby="h1">
+ <h2 id="h1">The program went from 28M to 104M views in under four months</h2>
+ <p class="sub">Total views on the Amboras creator program since May 2026.</p>
+ <div class="plot" id="plot" role="img" aria-label="Line chart of total Amboras program views. 28.2M by the end of August, when I was brought on, 100M on December 17 and 104.3M on December 22."></div>
+ <details><summary>See the numbers by month</summary>
+  <table><thead><tr><th>2026</th><th>Views</th><th>Posts</th></tr></thead><tbody>
+  <tr><td>May</td><td>1.6M</td><td>526</td></tr><tr><td>June</td><td>5.9M</td><td>571</td></tr><tr><td>July</td><td>6.6M</td><td>1,138</td></tr><tr><td>August</td><td>14.1M</td><td>3,323</td></tr><tr><td>September</td><td>14.9M</td><td>4,474</td></tr><tr><td>October</td><td>17.7M</td><td>12,200</td></tr><tr><td>November</td><td>26.0M</td><td>18,401</td></tr><tr><td>December 1 to 22</td><td>17.4M</td><td>10,224</td></tr>
+  </tbody></table></details>
+</section>
+
+<section aria-labelledby="h2">
+ <h2 id="h2">How two people manage a roster this size</h2>
+ <p class="sub">Every creator moves through the same system, so nobody gets lost and we can see who needs help.</p>
+ <ol class="sys">
+  <li><h3>Sign up</h3><p>Creators come in through SideShift, an application page and direct outreach. We look at their accounts before they start.</p></li>
+  <li><h3>Onboard</h3><p>A step-by-step portal covers the intro, their details, the brief, the contract and account setup. A daily call answers the rest.</p></li>
+  <li><h3>Warm up</h3><p>Three guided days get new accounts active and the first posts up before full posting begins.</p></li>
+  <li><h3>Private room</h3><p>Each creator has their own Discord room for scripts, feedback and questions, so nothing gets buried in a group chat.</p></li>
+  <li><h3>Review</h3><p>Videos go through one review queue. A coverage board shows which creators have videos ready and which don't.</p></li>
+  <li><h3>Track and unlock</h3><p>A daily report shows who posted, who didn't and what took off. Creators start on trial and unlock by getting views.</p></li>
+ </ol>
+</section>
+
+<section aria-labelledby="h3">
+ <h2 id="h3">I show up every day</h2>
+ <p class="sub">Creators keep posting when feedback is quick and someone always answers.</p>
+ <div class="duo">
+  <div>
+   <div class="st"><div class="big">~100</div><p>creator videos reviewed a day</p></div>
+   <div class="st"><div class="big">50+</div><p>creators I keep in regular contact with</p></div>
+  </div>
+  <div class="rows">
+   <div><b>Morning</b><span>Announce the day's call, review videos and read the daily report</span></div>
+   <div><b>Midday</b><span>Answer creator rooms, then do a second round of reviews and messages</span></div>
+   <div><b>Afternoon</b><span>Onboarding call for new creators</span></div>
+   <div><b>Every week</b><span>Office hours and a group call for unlocked creators</span></div>
+   <div><b>Always</b><span>Follow up with anyone who goes quiet</span></div>
+  </div>
+ </div>
+</section>
+
+<section aria-labelledby="h4">
+ <h2 id="h4">Creators I've helped sign up</h2>
+ <p class="sub">Five programs, from a community I built to brand campaigns starting from zero.</p>
+ <table class="su">
+  <thead><tr><th scope="col">Program</th><th scope="col">Sign-ups</th><th scope="col">What I did</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Amboras<small>Campaign manager</small></th><td class="n">328 in onboarding</td><td>These creators were in the onboarding steps above on December 21, on top of the active roster.</td></tr>
+   <tr><th scope="row">The Hive<small>Founder</small></th><td class="n">300+ members</td><td>Built a UGC creator community that I can recruit from. Eight brand campaigns have run through it.</td></tr>
+   <tr><th scope="row">Pazi AI<small>Creator manager</small></th><td class="n">17 creators in 4 days</td><td>Beat a target of 15. Set up the Discord, a bot that opens a private room for each creator, and the warm-up guide.</td></tr>
+   <tr><th scope="row">Dreamina by CapCut<small>Creator sourcing</small></th><td class="n">About 130 applications</td><td>Built the application form, reached out to creators and put together the UGC strategy.</td></tr>
+   <tr><th scope="row">Little Bird<small>With a partner</small></th><td class="n">9 creators signed</td><td>Handled recruiting and contracts, sent new scripts every week and met with the client regularly.</td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section aria-labelledby="h5">
+ <h2 id="h5">Top Amboras videos since September</h2>
+ <p class="sub">Made by creators on the program. Tap one to watch it.</p>
+ <div class="cards">
+  <a class="card" href="https://www.tiktok.com/@aiwithtroy/video/7703423148200414494" target="_blank" rel="noopener"><div class="th"><img src="../resume/thumbs/tt_7703423148200414494.jpg" alt=""><span>579K views</span></div><div><b>@aiwithtroy</b>TikTok</div></a>
+  <a class="card" href="https://www.instagram.com/reel/DdCieNkttDN/" target="_blank" rel="noopener"><div class="th"><img src="../resume/thumbs/ig_DdCieNkttDN.jpg" alt=""><span>464K views</span></div><div><b>@erenlovesecom</b>Instagram</div></a>
+  <a class="card" href="https://www.instagram.com/reel/DgBgZ5TMNNe/" target="_blank" rel="noopener"><div class="th"><img src="../resume/thumbs/ig_DgBgZ5TMNNe.jpg" alt=""><span>454K views</span></div><div><b>@siteswithty</b>Instagram</div></a>
+  <a class="card" href="https://www.instagram.com/reel/Df5iOfDqZAa/" target="_blank" rel="noopener"><div class="th"><img src="../resume/thumbs/ig_Df5iOfDqZAa.jpg" alt=""><span>431K views</span></div><div><b>@itsreallyroseeee</b>Instagram</div></a>
+ </div>
+</section>
+
+<section aria-labelledby="h6">
+ <h2 id="h6">I still make the videos too</h2>
+ <p class="sub" style="margin-bottom:0">I have 10M+ views across my own campaigns, including 2.4M on one branded video for Rewired. I was also the #2 creator at Amboras in August, before I became a manager there. When I tell a creator their hook is weak, I can show them how I'd fix it.</p>
+ <div class="links"><a class="btn" href="../resume/">See my resume</a><a class="btn o" href="../">Watch my videos</a></div>
+</section>
+
+<footer>Amboras figures come from the program's analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. The roster count is from November 28 (40 unlocked, 194 on trial), the onboarding count is from December 21, and video views are as of December 15.</footer>
+</div>
+<script>
+(()=>{
+const D=[['05-01',0],['05-15',.18],['05-29',1.01],['06-05',2.28],['06-12',3.73],['06-19',5.11],['06-26',6.56],['07-03',8.15],['07-10',8.92],['07-17',10.02],['07-24',11.46],['07-31',14.11],['08-07',17.92],['08-14',20.11],['08-21',23.23],['08-28',26.69],['08-31',28.21],['09-04',30.28],['09-11',33.45],['09-18',37.77],['09-25',41.02],['10-02',44.08],['10-09',47.1],['10-16',50.73],['10-23',53.98],['10-30',60.19],['11-06',67.8],['11-13',73.84],['11-20',78.72],['11-27',84.27],['12-04',90.55],['12-11',95.97],['12-17',100.58],['12-22',104.26]]
+ .map(([d,v])=>({t:Date.UTC(2026,d.slice(0,2)-1,+d.slice(3)),v}));
+const el=document.getElementById('plot'),t0=D[0].t,t1=D[D.length-1].t,cut=16;
+const day=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+function draw(){
+ const W=el.clientWidth,H=el.clientHeight,L=44,R=14,T=34,B=28,sm=W<560;
+ const x=t=>L+(t-t0)/(t1-t0)*(W-L-R),y=v=>H-B-v/110*(H-T-B);
+ const path=a=>a.map((p,i)=>(i?'L':'M')+x(p.t).toFixed(1)+' '+y(p.v).toFixed(1)).join('');
+ const post=D.slice(cut),c=D[cut],m=D[D.length-2];
+ let s=`<svg aria-hidden="true">`;
+ for(const v of[0,25,50,75,100])s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v?v+'M':0}</text>`;
+ ['May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].forEach((n,i)=>{if(!sm||i%2==0)s+=`<text x="${x(Date.UTC(2026,4+i,1))}" y="${H-6}">${n}</text>`});
+ s+=`<path d="${path(post)}L${x(t1)} ${y(0)}L${x(c.t)} ${y(0)}Z" fill="var(--acc)" opacity=".1"/>
+ <path d="${path(D.slice(0,cut+1))}" fill="none" stroke="var(--pre)" stroke-width="2"/><path d="${path(post)}" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round"/>
+ <line x1="${x(c.t)}" x2="${x(c.t)}" y1="${y(c.v)-10}" y2="${y(c.v)-40}" stroke="var(--mut)"/>
+ <text class="k" x="${x(c.t)+(sm?0:0)}" y="${y(c.v)-64}" text-anchor="end">I'm brought on</text><text x="${x(c.t)}" y="${y(c.v)-47}" text-anchor="end">September 1, 28M</text>
+ <text class="k" x="${x(m.t)-14}" y="${y(m.v)-10}" text-anchor="end">100M on December 17</text>`;
+ for(const p of[c,m])s+=`<circle cx="${x(p.t)}" cy="${y(p.v)}" r="5" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/>`;
+ s+=`<g id="h" style="display:none"><line y1="${T}" y2="${H-B}" stroke="var(--mut)"/><circle r="5" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/></g></svg><div class="tip"></div>`;
+ el.innerHTML=s;
+ const g=el.querySelector('#h'),tip=el.querySelector('.tip');
+ el.onpointermove=e=>{const px=e.clientX-el.getBoundingClientRect().left;
+  const p=D.reduce((a,b)=>Math.abs(x(b.t)-px)<Math.abs(x(a.t)-px)?b:a),X=x(p.t),Y=y(p.v);
+  g.style.display='';g.children[0].setAttribute('x1',X);g.children[0].setAttribute('x2',X);g.children[1].setAttribute('cx',X);g.children[1].setAttribute('cy',Y);
+  tip.innerHTML=`<b>${p.v.toFixed(1)}M</b>${day(p.t)}`;tip.style.display='block';tip.style.left=Math.min(W-45,Math.max(45,X))+'px';tip.style.top=Math.max(48,Y-12)+'px'};
+ el.onpointerleave=()=>{g.style.display='none';tip.style.display='none'};
+}
+draw();addEventListener('resize',draw);
+})();
+</script>
+</body>
+</html>
