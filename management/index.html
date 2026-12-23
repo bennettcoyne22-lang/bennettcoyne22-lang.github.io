@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bennett Coyne | Amboras case study</title>
-<meta name="description" content="How Bennett Coyne helped take the Amboras creator program past 100 million views.">
+<meta name="description" content="How Bennett Coyne helped take the Amboras creator program past 100 million views and 51,550 signups in 90 days.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -42,11 +42,17 @@ b.n{display:block;line-height:.95;font-variant-numeric:tabular-nums}
 .dark p{color:#c3dbe4}
 
 .sign{background:var(--pink)}
-.sign .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(32px,6vw,96px);align-items:end}
-.sign b{font-size:clamp(74px,11.6vw,164px);letter-spacing:-.06em;margin-left:-.04em}
-.sign .s2{display:grid;gap:28px}.sign .s2 b{font-size:clamp(46px,5.4vw,72px);letter-spacing:-.04em;margin:0 0 8px}
-.sign p{font-size:19px;font-weight:500}
+.sign .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,5vw,72px) clamp(32px,6vw,96px);align-items:end}
+.sign b{font-size:clamp(88px,12.4vw,176px);letter-spacing:-.06em;margin-left:-.04em}
 .sign h2{margin-top:20px;max-width:17ch}
+.sign p{font-weight:500;max-width:32ch}
+.sign .s2{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.sign .s2 b{font-size:clamp(46px,5.4vw,76px);letter-spacing:-.04em;margin:0 0 10px}
+.mo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);height:340px}
+.mo div{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:15px;font-weight:500}
+.mo em{font:500 clamp(18px,2vw,26px) "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.mo i{display:block;background:var(--ink);opacity:.5;margin:6px 0 8px;border-radius:3px 3px 0 0}
+.mo .hi i{opacity:1}.mo span{white-space:nowrap}
 
 .wk{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(3px,.8vw,12px);height:360px;margin-top:44px}
 .wk div{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:14px}
@@ -57,8 +63,8 @@ b.n{display:block;line-height:.95;font-variant-numeric:tabular-nums}
 .ice{background:var(--ice)}
 .day{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin:44px 0 clamp(40px,5vw,64px)}
 .day div{background:var(--ink);color:#fff;padding:clamp(24px,3vw,40px)}
-.day div+div{background:var(--pink);color:var(--ink)}
-.day b{font-size:clamp(60px,9vw,120px);letter-spacing:-.05em;margin-bottom:14px}
+.day div:nth-child(2),.day div:nth-child(3){background:var(--pink);color:var(--ink)}
+.day b{font-size:clamp(48px,9vw,120px);letter-spacing:-.05em;margin-bottom:14px}
 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,56px)}
 ol p{color:var(--mut);margin-top:6px;font-size:16px}
 
@@ -87,7 +93,7 @@ footer p{max-width:96ch}
 @media(max-width:900px){
  .hero{min-height:0;padding-bottom:0}.hero h1{max-width:12ch}
  #curve{position:relative;inset:auto;height:360px;margin:12px calc(-1*max(5vw,20px)) 0}
- .nums,.sign .in{grid-template-columns:minmax(0,1fr)}
+ .nums,.sign .in{grid-template-columns:minmax(0,1fr)}.mo{height:280px}
  ol{grid-template-columns:repeat(2,minmax(0,1fr))}
  .prog>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.prog p{grid-column:1/-1}
  .wk div:not(.hi):not(.e) em{visibility:hidden}.wk div:not(.s) span{visibility:hidden}.wk{height:280px}
@@ -95,7 +101,7 @@ footer p{max-width:96ch}
 @media(max-width:600px){
  #curve{height:300px}#curve .k{font-size:21px}
  .vids{grid-template-columns:repeat(2,minmax(0,1fr))}
- ol,.me .in,.prog>div{grid-template-columns:minmax(0,1fr)}ol{gap:24px}
+ ol,.me .in,.prog>div,.sign .s2{grid-template-columns:minmax(0,1fr)}ol{gap:24px}
  .day div{padding:20px 16px}.day p{font-size:15px;line-height:1.4}
 }
 em{font-style:normal}
@@ -107,7 +113,7 @@ em{font-style:normal}
  <div class="in">
   <div class="top"><span>Bennett Coyne</span><a href="../">Watch my videos</a></div>
   <h1>I helped take Amboras past 100 million views</h1>
-  <p>I'm a UGC campaign manager. Amboras, an AI ecommerce platform, brought me on in September to manage its creators. I coach them, review their videos and keep them posting.</p>
+  <p>I'm a UGC campaign manager. Amboras, an AI ecommerce platform, brought me on in September to manage its creators. Since then the program has added 76 million views and more than 51,000 signups.</p>
  </div>
  <div id="curve" role="img" aria-label="Total views on the Amboras creator program from May to December 2026: 28 million when I was brought on in September, 100 million on December 17 and 104 million by December 22."></div>
 </header>
@@ -127,8 +133,18 @@ em{font-style:normal}
 
 <section class="band sign" aria-labelledby="s1">
  <div class="in">
-  <div><b class="n">13,400+</b><h2 id="s1">new Amboras signups in under four weeks</h2></div>
-  <div class="s2"><div><b class="n">5,201</b><p>in the best week, up from 2,654 two weeks earlier</p></div><div><b class="n">1,198</b><p>on December 10 alone</p></div></div>
+  <div><b class="n">51,550</b><h2 id="s1">new Amboras signups in 90 days</h2></div>
+  <div class="mo" role="img" aria-label="Signups by month: 3,533 from September 23 to 30, 11,270 in October, 14,204 in November and 22,543 from December 1 to 21.">
+   <div><em>3,533</em><i style="height:12.5%"></i><span>Sep 23–30</span></div>
+   <div><em>11,270</em><i style="height:40%"></i><span>October</span></div>
+   <div><em>14,204</em><i style="height:50.4%"></i><span>November</span></div>
+   <div class="hi"><em>22,543</em><i style="height:80%"></i><span>Dec 1–21</span></div>
+  </div>
+  <div class="s2">
+   <div><b class="n">2×</b><p>October's signups, reached in December with 10 days left in the month</p></div>
+   <div><b class="n">10,718</b><p>signups in the best week, with a best day of 2,240</p></div>
+   <div><b class="n">4×</b><p>more signups per view: 1.78 per 1,000 in mid-December, up from 0.44 in late November</p></div>
+  </div>
  </div>
 </section>
 
@@ -146,15 +162,17 @@ em{font-style:normal}
   <p class="lead">Good feedback, fast, every day. In November I had 234 creators on the roster at once, and this is the system that kept them moving.</p>
   <div class="day">
    <div><b class="n">~100</b><p>videos I review a day</p></div>
-   <div><b class="n">50+</b><p style="color:inherit">creators I talk to consistently</p></div>
+   <div><b class="n">50+</b><p>creators I talk to consistently</p></div>
+   <div><b class="n">2 hrs</b><p>typical wait for my review, and 99.5% are back within a day</p></div>
+   <div><b class="n">697</b><p>creators finished onboarding, out of 1,213 who started</p></div>
   </div>
   <ol>
    <li><h3>Onboard</h3><p>Creators go through a step-by-step portal and a daily call, so they start with the brief, contract and accounts done.</p></li>
    <li><h3>Warm up</h3><p>Three guided days get new accounts active before full posting begins.</p></li>
-   <li><h3>Coach</h3><p>Each creator has a private Discord room for scripts, feedback and questions. I also hold office hours and weekly calls.</p></li>
-   <li><h3>Review</h3><p>Videos go through one queue. I check hooks, pacing and captions, and send back what to fix.</p></li>
+   <li><h3>Coach</h3><p>Each creator has a private Discord room, and I reply in them every day. I also hold office hours twice a week and a Monday call on what worked.</p></li>
+   <li><h3>Review</h3><p>Videos go through one queue and get the same 10 checks, from hook and pacing to lighting and captions. Creators hear exactly what to fix.</p></li>
    <li><h3>Track</h3><p>Every day I can see who posted, who didn't and what took off. Then I follow up with anyone who went quiet.</p></li>
-   <li><h3>Unlock</h3><p>Creators start on trial and unlock with a 25K-view video. Unlocked creators averaged 4.2K views a video, 3.8 times the trial average.</p></li>
+   <li><h3>Unlock</h3><p>Creators start on trial and unlock with a 25K-view video. 53 have done it since October. Unlocked creators averaged 4.2K views a video, 3.8 times the trial average.</p></li>
   </ol>
  </div>
 </section>
@@ -162,7 +180,7 @@ em{font-style:normal}
 <section class="band" aria-labelledby="s4">
  <div class="in">
   <h2 id="s4">Top videos from creators I manage</h2>
-  <p class="lead">The most-viewed Amboras videos posted since September.</p>
+  <p class="lead">The biggest post since September reached 2.87 million views. Here are eight more that took off.</p>
   <div class="vids" id="vids"></div>
  </div>
 </section>
@@ -191,7 +209,7 @@ em{font-style:normal}
 </section>
 </main>
 
-<footer><p class="in">Views, posts and engagement are program totals from the Amboras analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. Signups are all signups shown on the dashboard from November 16 to December 10 (13,453, leaving out the evening of November 28 and November 29). The roster (40 unlocked, 194 on trial) and views-per-video figures are also from November 28. Video views are as of December 15, and the last 30 days are November 23 to December 22.</p></footer>
+<footer><p class="in">Views, posts and engagement are program totals from the Amboras analytics dashboard, May 1 to December 22, 2026. "Since September" means September 1 to December 22. Signups count every new Amboras account from September 23 to December 21, 2026, the dashboard's 90-day view, so the first three weeks of September aren't included. Onboarding, unlock and review figures run through December 21. The roster (40 unlocked, 194 on trial) and views-per-video figures are from November 28. Video views are as of December 15, and the last 30 days are November 23 to December 22.</p></footer>
 
 <script>
 {
